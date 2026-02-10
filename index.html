@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sleep Analyzer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>😴 Sleep Analyzer</h1>
+    <p>Analyze your sleep quality and improve your health</p>
+</header>
+
+<!-- INFO CARDS -->
+<section class="cards">
+    <div class="card">
+        <img src="images/كم ساعة نوم نحتاج فعلًا؟ حسب العمر، النشاط، وأسلوب الحياة.jfif" alt="Sleep Bed">
+        <h3>🛌 Sleep Advice</h3>
+        <p>Go to bed at the same time every night to improve sleep quality.</p>
+    </div>
+
+    <div class="card">
+        <img src="images/Top Foods That Help Lower Cortisol.jfif" alt="Healthy Food">
+        <h3>🥗 Good Food</h3>
+        <p>Eat bananas, milk, dates, and almonds for better sleep.</p>
+    </div>
+
+    <div class="card">
+        <img src="images/Navigating the Night_ Relationship Between Screen Time and Sleep.jfif" alt="No Phone">
+        <h3>📵 Healthy Habit</h3>
+        <p>Avoid mobile phones at least 30 minutes before sleeping.</p>
+    </div>
+</section>
+
+<section class="container">
+
+    <form id="sleepForm" class="form">
+        <h2>Add Sleep Record</h2>
+
+        <input type="text" id="day" placeholder="Day (e.g. Monday)">
+
+        <label>Sleep Time</label>
+        <input type="time" id="sleepTime">
+
+        <label>Wake Up Time</label>
+        <input type="time" id="wakeTime">
+
+        <input type="number" id="wakeCount" placeholder="Times you woke up at night">
+
+        <button type="submit">Analyze Sleep</button>
+        <p id="message"></p>
+    </form>
+
+    <section class="records">
+        <h2>Your Sleep Analysis</h2>
+        <ul id="sleepList"></ul>
+    </section>
+
+</section>
+
+<footer>
+    <p>© 2026 Sleep Analyzer | Student Project</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
